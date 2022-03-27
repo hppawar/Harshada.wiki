@@ -1,4 +1,4 @@
-Welcome to the Harshada wiki!
+
 ![Slide1](https://user-images.githubusercontent.com/102460428/160274373-40c57019-c928-4b2d-820b-160f5e47080f.JPG)
 ![Updated content](https://user-images.githubusercontent.com/102460428/160274619-53d47603-265e-4f33-ae4a-d6528a528d7b.jpg)
 ![Slide2](https://user-images.githubusercontent.com/102460428/160274376-ca64b1aa-7195-40e7-a163-3a70da4355a7.JPG)
